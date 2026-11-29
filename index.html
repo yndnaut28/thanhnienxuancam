@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="XUÂN CẨM HERITAGE — Cổng Thông Tin Du Lịch & Di Tích Số Xã Xuân Cẩm. Cung cấp thông tin về 42 điểm di tích lịch sử, văn hóa, lễ hội và 5 điểm hỗ trợ tại xã Xuân Cẩm.">
+    <title>Cổng Thông Tin Du Lịch & Di Tích Số Xã Xuân Cẩm</title>
+    
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;1,9..144,600&display=swap" rel="stylesheet" />
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js" defer></script>
+    <script src="script.js" defer></script>
+
+    <link rel="icon" type="image/png" href="img_logo/logodoantn.png">
+</head>
+<body>
+
+    <header class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#top" class="brand">
+                <img
+                    class="brand-logo"
+                    src="img_logo/logodoantn.png"
+                    alt="Logo Đoàn Thanh niên"
+                    onerror="this.style.display='none'"
+                />
+                <div class="brand-text">
+                    <span class="brand-title" data-i18n="brandTitle">TUỔI TRẺ XÃ XUÂN CẨM</span>
+                    <span class="brand-sub" data-i18n="brandSub">Công trình Thanh niên Số hóa Di tích</span>
+                </div>
+            </a>
+
+            <!-- Segmented Pill Tabbar -->
+            <nav class="nav-pill-group" id="navLinks" aria-label="Điều hướng chính">
+                <a href="#directory" class="nav-tab active" data-section="directory">
+                    <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-6h6v6"/>
+                    </svg>
+                    <span data-i18n="navDirectory">42 Di tích</span>
+                </a>
+                <a href="#safety" class="nav-tab" data-section="safety">
+                    <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                    </svg>
+                    <span data-i18n="navSafety">5 Điểm hỗ trợ</span>
+                </a>
+            </nav>
+
+            <div class="nav-actions">
+                <!-- Bộ đếm lượt xem thật trực tuyến -->
+                <div class="visitor-pill" id="visitorPill" title="Tổng lượt truy cập thực tế từ tất cả thiết bị">
+                    <span class="pulse-dot" id="visitorDot"></span>
+                    <span class="visitor-text" data-i18n="visitorLabel">Lượt xem:</span>
+                    <strong id="visitorCount" class="visitor-num">...</strong>
+                </div>
+
+                <!-- Nút chuyển ngôn ngữ với cờ SVG sắc nét -->
+                <button id="langToggle" class="lang-pill" type="button" aria-label="Chuyển đổi ngôn ngữ">
+                    <span id="langFlagWrap" class="flag-icon" aria-hidden="true">
+                        <svg viewBox="0 0 30 20" width="20" height="14">
+                            <rect width="30" height="20" rx="2" fill="#da251d"/>
+                            <polygon points="15,4 16.76,9.41 22.45,9.41 17.85,12.75 19.61,18.16 15,14.82 10.39,18.16 12.15,12.75 7.55,9.41 13.24,9.41" fill="#ffff00"/>
+                        </svg>
+                    </span>
+                    <span id="langText">VI</span>
+                    <svg class="chevron-icon" viewBox="0 0 20 20" fill="currentColor" width="14" height="14">
+                        <path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/>
+                    </svg>
+                </button>
+
+                <button id="mobileMenuBtn" class="mobile-menu-btn mobile-only" type="button" aria-label="Mở menu" aria-expanded="false">
+                    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+                        <line x1="4" y1="7" x2="20" y2="7"/>
+                        <line x1="4" y1="12" x2="20" y2="12"/>
+                        <line x1="4" y1="17" x2="20" y2="17"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main id="top">
+        <!-- 1. HERO SLIDESHOW ẢNH CÁC CHÙA + LỚP PHỦ ĐEN OPACITY THẤP + CHUYỂN TIẾP MƯỢT -->
+        <section class="hero-banner" aria-label="Giới thiệu nổi bật">
+            <div class="hero-slides" id="heroSlides"></div>
+            <div class="hero-overlay" aria-hidden="true"></div>
+            <div class="hero-bottom-fade" aria-hidden="true"></div>
+
+            <div class="container hero-banner-content">
+                <div class="hero-tag hero-tag-glass" style="--hero-d:0ms">
+                    <img class="tag-logo" src="img_logo/logodoantn.png" alt="" onerror="this.style.display='none'" />
+                    <span data-i18n="heroTag">Công trình Thanh niên • Chuyển đổi số Di sản 2026</span>
+                </div>
+
+                <h1 class="hero-banner-title" style="--hero-d:90ms" data-i18n="heroTitle">
+                    Tự Hào Quê Hương<br>Hành Trình Số Hóa Di Sản <span class="text-highlight-gold">Xã Xuân Cẩm</span>
+                </h1>
+
+                <div class="hero-banner-cta" style="--hero-d:180ms">
+                    <a href="#directory" class="btn btn-primary btn-shine">
+                        <span data-i18n="btnExplore">Khám phá 42 điểm đến</span>
+                    </a>
+                    <a href="#safety" class="btn btn-glass">
+                        <span data-i18n="btnSupport">Xem 5 điểm hỗ trợ</span>
+                    </a>
+                </div>
+
+                <div class="hero-slide-controls">
+                    <span id="heroSlideCaption" class="hero-slide-caption">Chùa Xuân Biều</span>
+                    <div id="heroDots" class="hero-dots" role="tablist" aria-label="Chọn ảnh trình chiếu"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. PHẦN GIỚI THIỆU & BỨC TƯỜNG 42 ẢNH DI TÍCH -->
+        <section class="intro-wall-section">
+            <div class="hero-orb hero-orb-1" aria-hidden="true"></div>
+            <div class="hero-orb hero-orb-2" aria-hidden="true"></div>
+            <div class="container intro-wall-grid">
+                <div class="intro-copy reveal">
+                    <span class="section-eyebrow" data-i18n="introEyebrow">Giới thiệu Công trình Thanh niên</span>
+                    <h2 class="intro-heading" data-i18n="introHeading">Kết Nối Giá Trị Văn Hóa Lịch Sử Trên Nền Tảng Số</h2>
+                    <p class="hero-desc" data-i18n="heroDesc">
+                        Sản phẩm xung kích của Đoàn Thanh niên xã Xuân Cẩm nhằm quảng bá 42 di tích lịch sử – văn hóa tiêu biểu cùng hệ thống 5 trụ sở hỗ trợ tại địa phương. Hỗ trợ tra cứu thông minh, chỉ đường tọa độ trực tiếp, thuyết minh tự động và mã QR gắn biển tại thực địa.
+                    </p>
+                    <div class="intro-stats">
+                        <div class="stat-box">
+                            <strong>42</strong>
+                            <span data-i18n="statSites">Di tích lịch sử – văn hóa</span>
+                        </div>
+                        <div class="stat-box">
+                            <strong>05</strong>
+                            <span data-i18n="statSupport">Trụ sở &amp; điểm hỗ trợ</span>
+                        </div>
+                        <div class="stat-box">
+                            <strong>QR 24/7</strong>
+                            <span data-i18n="statQr">Thuyết minh &amp; chỉ đường</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Bức tường ảnh 42 di tích: fill kín ảnh thực tế + mã số -->
+                <div class="wall reveal" style="--stagger:80ms">
+                    <div id="heritageWall" class="wall-grid"></div>
+                    <div id="wallLegend" class="wall-legend"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. DANH MỤC & BỘ LỌC 42 DI TÍCH -->
+        <section id="directory" class="section">
+            <div class="container">
+                <div class="section-head reveal">
+                    <div>
+                        <span class="section-eyebrow" data-i18n="dirEyebrow">Bản đồ số di tích 2026</span>
+                        <h2 class="section-title" data-i18n="dirTitle">Danh Mục 42 Di Tích Trên Địa Bàn Xã Xuân Cẩm</h2>
+                    </div>
+                    <div class="result-counter">
+                        <span data-i18n="showingLabel">Đang hiển thị:</span>
+                        <strong id="visibleCount">42</strong> / 42
+                    </div>
+                </div>
+
+                <!-- Thanh tìm kiếm & Lọc hiện đại -->
+                <div class="filter-bar reveal" style="--stagger:60ms">
+                    <div class="search-box">
+                        <svg class="search-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <circle cx="11" cy="11" r="8"></circle>
+                            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                        </svg>
+                        <input
+                            type="text"
+                            id="searchInput"
+                            placeholder="Tìm tên di tích, thôn"
+                            data-i18n-placeholder="searchPlaceholder"
+                            autocomplete="off"
+                        />
+                        <button id="clearSearchBtn" class="clear-input hidden" type="button" aria-label="Xóa từ khóa">✕</button>
+                    </div>
+
+                    <div class="filter-controls">
+                        <div class="select-wrap">
+                            <label for="villageFilter" data-i18n="filterVillageLabel">Đơn vị / Thôn:</label>
+                            <select id="villageFilter">
+                                <option value="all" data-i18n="optAllVillages">Tất cả đơn vị</option>
+                            </select>
+                        </div>
+
+                        <div class="select-wrap">
+                            <label for="typeFilter" data-i18n="filterTypeLabel">Loại hình:</label>
+                            <select id="typeFilter">
+                                <option value="all" data-i18n="optAllTypes">Tất cả loại hình</option>
+                                <option value="dinh" data-i18n="optDinh">Đình làng</option>
+                                <option value="chua" data-i18n="optChua">Chùa cổ</option>
+                                <option value="lang_nghe" data-i18n="optLangNghe">Lăng mộ, Đền &amp; Nghè</option>
+                                <option value="cach_mang" data-i18n="optCachMang">Di tích Lịch sử – Cách mạng</option>
+                            </select>
+                        </div>
+
+                        <button id="resetFiltersBtn" class="btn btn-outline btn-sm btn-reset" type="button">
+                            <span data-i18n="btnReset">↺ Đặt lại</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Lưới thẻ 42 di tích với hiệu ứng chạy LED viền ngoài -->
+                <div id="heritageGrid" class="heritage-grid"></div>
+
+                <!-- Trạng thái không tìm thấy kết quả -->
+                <div id="emptyState" class="empty-state hidden">
+                    <h3 data-i18n="emptyTitle">Không tìm thấy di tích phù hợp</h3>
+                    <p data-i18n="emptyDesc">Thử thay đổi từ khóa tìm kiếm hoặc đặt lại bộ lọc đơn vị / loại hình để xem toàn bộ 42 điểm đến.</p>
+                    <button type="button" class="btn btn-primary btn-sm" onclick="resetAllFilters()">
+                        <span data-i18n="btnShowAll">Hiển thị tất cả 42 di tích</span>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. 5 ĐIỂM HỖ TRỢ & TRỤ SỞ TẠI ĐỊA PHƯƠNG -->
+        <section id="safety" class="section section-tinted">
+            <div class="container">
+                <div class="section-head reveal">
+                    <div>
+                        <span class="section-eyebrow" data-i18n="safetyEyebrow">Đồng hành cùng nhân dân &amp; du khách</span>
+                        <h2 class="section-title" data-i18n="safetyTitle">5 Trụ Sở &amp; Điểm Hỗ Trợ Tại Địa Phương</h2>
+                    </div>
+                    <div class="result-counter">
+                        <strong data-i18n="supportCountBadge">05 điểm hỗ trợ</strong>
+                    </div>
+                </div>
+
+                <div class="safety-grid">
+                    <!-- 1.1 Trụ sở Đảng ủy, UBND xã Xuân Cẩm -->
+                    <article class="safety-card reveal" style="--stagger:0ms">
+                        <div class="safety-img dual-slideshow">
+                            <img
+                                class="slide-item active"
+                                src="img_content/1.1. Trụ sở Đảng ủy, UBND xã Xuân Cẩm.jpg"
+                                alt="Trụ sở Đảng ủy, UBND xã Xuân Cẩm (Ảnh 1)"
+                                data-fallback-title="Đảng ủy &amp; UBND Xã Xuân Cẩm"
+                                onerror="handleImageFallback(this)"
+                            />
+                            <img
+                                class="slide-item"
+                                src="img_content/1.1.2 Trụ sở Đảng ủy, UBND xã Xuân Cẩm.jpg"
+                                alt="Trụ sở Đảng ủy, UBND xã Xuân Cẩm (Ảnh 2)"
+                                data-fallback-title="Đảng ủy &amp; UBND Xã Xuân Cẩm"
+                                onerror="handleImageFallback(this)"
+                            />
+                        </div>
+                        <div class="safety-info">
+                            <div class="safety-badges">
+                                <span class="pill pill-navy">1.1</span>
+                                <span class="pill pill-blue" data-i18n="sup1Badge">Hành chính &amp; Điều hành</span>
+                            </div>
+                            <h3 data-i18n="sup1Title">Trụ sở Đảng ủy, UBND xã Xuân Cẩm</h3>
+                            <p data-i18n="sup1Desc">
+                                Trung tâm hành chính của xã Xuân Cẩm, tiếp nhận thông tin, hướng dẫn thủ tục và hỗ trợ các đoàn khách về làm việc, tham quan địa phương.
+                            </p>
+                            <div class="safety-actions">
+                                <a href="https://www.google.com/maps/search/?api=1&query=21.29706993647075,105.95992729754721&gidzl=wt8NLdU2x4ZgQnDGVPxaIEfh6bvgoRP0z6yUNp_BjaEeRKrVCPBcIAniIbLadBqO-6r13ZIknyulTuFiIW" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm btn-shine">
+                                    <span>📍</span>
+                                    <span data-i18n="btnFindMap">Chỉ đường bản đồ</span>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 1.2 Trụ sở Ủy ban MTTQ và các tổ chức Chính trị xã hội xã Xuân Cẩm -->
+                    <article class="safety-card reveal" style="--stagger:70ms">
+                        <div class="safety-img">
+                            <img
+                                src="img_content/1.2. Trụ sở Ủy ban MTTQ.jpg"
+                                alt="Trụ sở Ủy ban MTTQ và các tổ chức Chính trị xã hội xã Xuân Cẩm"
+                                data-fallback-title="Ủy ban MTTQ &amp; Đoàn thể Xã"
+                                onerror="handleImageFallback(this)"
+                            />
+                        </div>
+                        <div class="safety-info">
+                            <div class="safety-badges">
+                                <span class="pill pill-navy">1.2</span>
+                                <span class="pill pill-blue" data-i18n="sup2Badge">Mặt trận &amp; Đoàn thể</span>
+                            </div>
+                            <h3 data-i18n="sup2Title">Trụ sở Ủy ban MTTQ và các tổ chức Chính trị xã hội xã Xuân Cẩm</h3>
+                            <p data-i18n="sup2Desc">
+                                Đầu mối kết nối các hoạt động cộng đồng, Đoàn Thanh niên xung kích tình nguyện hướng dẫn và đồng hành cùng du khách tại các điểm di tích.
+                            </p>
+                            <div class="safety-actions">
+                                <a href="https://www.google.com/maps/search/?api=1&query=21.2724163,105.9513268&gidzl=Ma51NOSTx2nRM4LRZG7aB5jUHLwQKBylHLf1NyzIlomPM19VmGll9nrP5LMK1RHtILWU3ZJlQvX0XnpiBW" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm btn-shine">
+                                    <span>📍</span>
+                                    <span data-i18n="btnFindMap">Chỉ đường bản đồ</span>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 1.3 Trạm Y tế xã -->
+                    <article class="safety-card reveal" style="--stagger:140ms">
+                        <div class="safety-img">
+                            <img
+                                src="img_content/1.3. Trạm y tế.jpg"
+                                alt="Trạm Y tế xã Xuân Cẩm"
+                                data-fallback-title="Trạm Y tế Xã Xuân Cẩm"
+                                onerror="handleImageFallback(this)"
+                            />
+                        </div>
+                        <div class="safety-info">
+                            <div class="safety-badges">
+                                <span class="pill pill-navy">1.3</span>
+                                <span class="pill pill-green" data-i18n="sup3Badge">Y tế &amp; Sơ cứu</span>
+                            </div>
+                            <h3 data-i18n="sup3Title">Trạm Y tế xã Xuân Cẩm</h3>
+                            <p data-i18n="sup3Desc">
+                                Hỗ trợ chăm sóc sức khỏe ban đầu, sơ cứu và tư vấn y tế kịp thời cho nhân dân cùng du khách thập phương khi về tham quan, dự lễ hội.
+                            </p>
+                            <div class="safety-actions">
+                                <a href="https://www.google.com/maps/place/21%C2%B017'44.8%22N+105%C2%B057'28.0%22E/@21.2957729,105.9577858,17z/data=!3m1!4b1!4m4!3m3!8m2!3d21.2957729!4d105.9577858?entry=ttu&g_ep=EgoyMDI2MTAyMC4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm btn-shine">
+                                    <span>📍</span>
+                                    <span data-i18n="btnFindMap">Chỉ đường bản đồ</span>
+                                </a>
+                                <a href="tel:115" class="btn btn-danger-soft btn-sm">
+                                    <span>🚑</span>
+                                    <span>115</span>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 1.4 Công an xã -->
+                    <article class="safety-card reveal" style="--stagger:210ms">
+                        <div class="safety-img">
+                            <img
+                                src="img_content/1.4. Công an xã.jpg"
+                                alt="Công an xã Xuân Cẩm"
+                                data-fallback-title="Công an Xã Xuân Cẩm"
+                                onerror="handleImageFallback(this)"
+                            />
+                        </div>
+                        <div class="safety-info">
+                            <div class="safety-badges">
+                                <span class="pill pill-navy">1.4</span>
+                                <span class="pill pill-blue" data-i18n="sup4Badge">An ninh &amp; Trật tự</span>
+                            </div>
+                            <h3 data-i18n="sup4Title">Công an xã Xuân Cẩm</h3>
+                            <p data-i18n="sup4Desc">
+                                Đảm bảo an ninh trật tự, an toàn giao thông trên các tuyến đường liên thôn và hỗ trợ giải quyết các tình huống khẩn cấp cho du khách.
+                            </p>
+                            <div class="safety-actions">
+                                <a href="https://www.google.com/maps/search/?api=1&query=21.26061068384094,105.97218294637834&gidzl=bKEFDn8bFGcKMein63ar2PHTWpuFQMO0Ybc7FrfhPWFMMzG_L38s2D9QqpK1F6rOXblORZIrKOSF4YGz2m" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm btn-shine">
+                                    <span>📍</span>
+                                    <span data-i18n="btnFindMap">Chỉ đường bản đồ</span>
+                                </a>
+                                <a href="tel:113" class="btn btn-danger-soft btn-sm">
+                                    <span>🚓</span>
+                                    <span>113</span>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 1.5 Ban Chỉ huy Quân sự xã -->
+                    <article class="safety-card reveal" style="--stagger:280ms">
+                        <div class="safety-img">
+                            <img
+                                src="img_content/1.5. Ban Chỉ huy Quân sự xã.jpg"
+                                alt="Ban Chỉ huy Quân sự xã Xuân Cẩm"
+                                data-fallback-title="Ban Chỉ huy Quân sự Xã"
+                                onerror="handleImageFallback(this)"
+                            />
+                        </div>
+                        <div class="safety-info">
+                            <div class="safety-badges">
+                                <span class="pill pill-navy">1.5</span>
+                                <span class="pill pill-red" data-i18n="sup5Badge">Quốc phòng &amp; Cứu hộ</span>
+                            </div>
+                            <h3 data-i18n="sup5Title">Ban Chỉ huy Quân sự xã Xuân Cẩm</h3>
+                            <p data-i18n="sup5Desc">
+                                Phối hợp giữ gìn trật tự trị an, phòng chống thiên tai, cứu hộ cứu nạn và bảo vệ an toàn các khu di tích lịch sử – cách mạng trên địa bàn.
+                            </p>
+                            <div class="safety-actions">
+                                <a href="https://www.google.com/maps/place/21%C2%B017'48.2%22N+105%C2%B056'19.2%22E/@21.2967241,105.9386736,17z/data=!3m1!4b1!4m4!3m3!8m2!3d21.2967241!4d105.9386736?entry=ttu&g_ep=EgoyMDI2MTAyMC4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm btn-shine">
+                                    <span>📍</span>
+                                    <span data-i18n="btnFindMap">Chỉ đường bản đồ</span>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="brand">
+                <div class="footer-logo-wrap">
+                    <img
+                        class="footer-logo"
+                        src="img_logo/logodoantn.png"
+                        alt="Logo Đoàn Thanh niên"
+                        onerror="this.parentElement.style.display='none'"
+                    />
+                </div>
+                <div class="brand-text">
+                    <span class="brand-title footer-brand-title">ĐOÀN TNCS HỒ CHÍ MINH XÃ XUÂN CẨM</span>
+                    <span class="brand-sub footer-brand-sub" data-i18n="footerSub">Tuổi trẻ xung kích – Bảo tồn và phát huy giá trị di sản quê hương</span>
+                </div>
+            </div>
+            <div class="footer-note">
+                <p data-i18n="footerCopy">© 2026 Công trình Thanh niên Số hóa Danh sách 42 di tích xã Xuân Cẩm. Hỗ trợ quét mã QR tại điểm di tích.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal Chi tiết Di tích + Thuyết minh Audio + Mã QR in biển -->
+    <div id="siteModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <div class="modal-dialog">
+            <button type="button" class="modal-close" onclick="closeSiteModal()" aria-label="Đóng cửa sổ">✕</button>
+
+            <div class="modal-layout">
+                <div class="modal-media">
+                    <div class="modal-img-box" onclick="openLightbox()" title="Bấm để phóng to ảnh">
+                        <img id="modalImg" src="" alt="" />
+                        <span class="zoom-hint" data-i18n="zoomHint">🔍 Phóng to ảnh</span>
+                    </div>
+
+                    <!-- Khu vực Mã QR in biển di tích -->
+                    <div class="qr-card">
+                        <div id="modalQrBox" class="qr-canvas-wrap"></div>
+                        <div class="qr-meta">
+                            <strong data-i18n="qrHeading">Mã QR Gắn Biển Thực Địa</strong>
+                            <p data-i18n="qrSub">Du khách quét mã để mở trang thuyết minh và bản đồ chỉ đường của di tích này.</p>
+                            <button type="button" class="btn btn-outline btn-sm" onclick="downloadQrPlaque()">
+                                <span>⬇️</span>
+                                <span data-i18n="btnDownloadQr">Tải ảnh biển QR (.PNG)</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="modal-content">
+                    <div class="modal-badges">
+                        <span id="modalCode" class="pill pill-navy">#01</span>
+                        <span id="modalVillage" class="pill pill-blue">Xuân Biều</span>
+                        <span id="modalType" class="pill pill-red">Di tích lịch sử</span>
+                    </div>
+
+                    <h2 id="modalTitle" class="modal-title">Tên di tích</h2>
+
+                    <!-- Trình phát thuyết minh tự động có sóng âm chuyển động -->
+                    <div id="audioBar" class="audio-bar">
+                        <button id="audioPlayBtn" type="button" class="btn btn-primary btn-sm btn-shine" onclick="toggleAudioGuide()">
+                            <span id="audioIcon">🔊</span>
+                            <span id="audioLabel" data-i18n="btnAudioPlay">Nghe thuyết minh</span>
+                        </button>
+                        <span class="eq-bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+                        <span id="audioStatus" class="audio-status" data-i18n="audioReady">Sẵn sàng đọc giới thiệu di tích</span>
+                    </div>
+
+                    <div class="modal-desc-box">
+                        <h4 data-i18n="overviewHeading">Giới thiệu giá trị lịch sử – văn hóa</h4>
+                        <p id="modalDesc"></p>
+                    </div>
+
+                    <div class="modal-actions">
+                        <a id="modalMapBtn" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-shine">
+                            <span>🧭</span>
+                            <span data-i18n="btnOpenMaps">Mở bản đồ chỉ đường</span>
+                        </a>
+                        <button type="button" class="btn btn-outline" onclick="copyCurrentSiteLink()">
+                            <span>🔗</span>
+                            <span data-i18n="btnShareLink">Sao chép liên kết</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Lightbox xem ảnh toàn màn hình -->
+    <div id="lightbox" class="lightbox hidden" onclick="closeLightbox()">
+        <button type="button" class="lightbox-close" onclick="closeLightbox()" aria-label="Đóng ảnh phóng to">✕</button>
+        <img id="lightboxImg" src="" alt="" onclick="event.stopPropagation()" />
+        <div id="lightboxCaption" class="lightbox-caption"></div>
+    </div>
+
+    <!-- Custom Toast Notification -->
+    <div id="toastContainer" class="toast-container" aria-live="polite"></div>
+
+</body>
+</html>
