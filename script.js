@@ -958,7 +958,7 @@ function initWallSpotlight() {
 }
 
 // ============================================================================
-// BỘ ĐẾM LƯỢT TRUY CẬP THẬT TOÀN CẦU
+// BỘ ĐẾM LƯỢT TRUY CẬP THẬT TOÀN CẦU (CỘNG DỒN MỌI THIẾT BỊ & MỖI LẦN TẢI TRANG)
 // ============================================================================
 async function initRealVisitorCounter() {
   const countEl = document.getElementById("visitorCount");
@@ -966,39 +966,28 @@ async function initRealVisitorCounter() {
 
   const NAMESPACE = "xuan-cam-heritage-2026";
   const KEY = "total-visits";
-  const sessionFlag = "xuancam_real_visit_counted";
   const localCacheKey = "xuancam_real_visit_cache";
 
-  const alreadyCountedThisSession = sessionStorage.getItem(sessionFlag) === "1";
-  const endpoint = alreadyCountedThisSession
-    ? `https://api.counterapi.dev/v1/${NAMESPACE}/${KEY}`
-    : `https://api.counterapi.dev/v1/${NAMESPACE}/${KEY}/up`;
-
   try {
-    const response = await fetch(endpoint, {
-      method: "GET",
-      cache: "no-store"
-    });
+    const response = await fetch(
+      `https://abacus.jasoncameron.dev/hit/${NAMESPACE}/${KEY}`,
+      { method: "GET", cache: "no-store" }
+    );
     if (!response.ok) throw new Error("Counter API error");
 
     const data = await response.json();
-    const realCount = Number(data && data.count);
+    const realCount = Number(data && data.value);
 
     if (!Number.isNaN(realCount) && realCount > 0) {
-      sessionStorage.setItem(sessionFlag, "1");
       localStorage.setItem(localCacheKey, String(realCount));
       countEl.textContent = realCount.toLocaleString("vi-VN");
       return;
     }
     throw new Error("Invalid count payload");
   } catch (err) {
-    let fallbackCount = parseInt(localStorage.getItem(localCacheKey) || "0", 10);
-    if (!alreadyCountedThisSession) {
-      fallbackCount += 1;
-      localStorage.setItem(localCacheKey, String(fallbackCount));
-      sessionStorage.setItem(sessionFlag, "1");
-    }
-    countEl.textContent = Math.max(1, fallbackCount).toLocaleString("vi-VN");
+    let fallbackCount = parseInt(localStorage.getItem(localCacheKey) || "0", 10) + 1;
+    localStorage.setItem(localCacheKey, String(fallbackCount));
+    countEl.textContent = fallbackCount.toLocaleString("vi-VN");
   }
 }
 
