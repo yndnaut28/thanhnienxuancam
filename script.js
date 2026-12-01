@@ -7,7 +7,7 @@ const HERITAGE_SITES = [
     village: "Xuân Biều",
     type: "cach_mang",
     image: "img_content/1. Đình Xuân Biều.jpg",
-    mapUrl: "[https://maps.app.goo.gl/aGR8DCBEsyQGhHgD7?g_st=ic](https://maps.app.goo.gl/aGR8DCBEsyQGhHgD7?g_st=ic)",
+    mapUrl: "https://maps.app.goo.gl/aGR8DCBEsyQGhHgD7?g_st=ic",
     desc: "Đình Xuân Biều là Di tích Quốc gia đặc biệt thuộc quần thể Di tích An toàn khu II (ATK2) của Trung ương, tọa lạc bên bờ Bắc sông Cầu tại thôn Xuân Biều. Ngôi đình thờ các vị thần Cao Sơn – Quý Minh và mang kiến trúc truyền thống cổ kính đặc trưng của vùng Kinh Bắc. Trong cao trào Cách mạng Tháng Tám năm 1945, Đình Xuân Biều là địa điểm diễn ra cuộc khởi nghĩa giành chính quyền sớm nhất trong toàn vùng ATK2 vào ngày 12/3/1945, trở thành biểu tượng tiêu biểu cho truyền thống đấu tranh cách mạng kiên cường của quê hương.",
     descEn: "Xuan Bieu Communal House is a Special National Relic within the Central Safe Zone II (ATK2) complex along the northern bank of the Cau River. Dedicated to deities Cao Son and Quy Minh, it preserves traditional Kinh Bac architecture and marks the site of the earliest revolutionary uprising in ATK2 on March 12, 1945."
   },
@@ -19,7 +19,7 @@ const HERITAGE_SITES = [
     village: "Xuân Biều",
     type: "chua",
     image: "img_content/2. Chùa Xuân Biều.jpg",
-    mapUrl: "[https://maps.app.goo.gl/hKM1hNZXGodSssbf9?g_st=ic](https://maps.app.goo.gl/hKM1hNZXGodSssbf9?g_st=ic)",
+    mapUrl: "https://maps.app.goo.gl/hKM1hNZXGodSssbf9?g_st=ic",
     desc: "Chùa Xuân Biều nằm trong cụm di tích văn hóa – tín ngưỡng truyền thống của thôn Xuân Biều, là cơ sở thờ tự Phật giáo gắn bó lâu đời với đời sống tinh thần và sinh hoạt lễ hội của nhân dân địa phương. Hồ sơ tư liệu lịch sử chi tiết của công trình đang tiếp tục được rà soát, bổ sung từ Ban Văn hóa – Xã hội xã Xuân Cẩm.",
     descEn: "Xuan Bieu Pagoda belongs to the traditional cultural and religious complex of Xuan Bieu hamlet, serving as a longstanding Buddhist sanctuary for the local community. Detailed historical records are being updated in coordination with the commune's cultural office."
   },
@@ -31,7 +31,7 @@ const HERITAGE_SITES = [
     village: "Cẩm Bào",
     type: "lang_nghe",
     image: "img_content/3. Lăng đá Bầu.jpg",
-    mapUrl: "[https://maps.app.goo.gl/ANtmk9Za7wDNiHF1A?g_st=iz](https://maps.app.goo.gl/ANtmk9Za7wDNiHF1A?g_st=iz)",
+    mapUrl: "https://maps.app.goo.gl/ANtmk9Za7wDNiHF1A?g_st=iz",
     desc: "Lăng đá Bầu tại thôn Cẩm Bào là Di tích Lịch sử – Văn hóa cấp Quốc gia (được xếp hạng từ năm 1964), nơi an nghỉ của Quận công Ngô Đình Hoành – một võ quan dưới triều vua Lê Thần Tông. Toàn bộ tường bao, cổng lăng và khu mộ được xây dựng bằng đá ong cổ kính theo hướng Tây Nam; dọc đường thần đạo bố trí cân đối các cặp tượng võ sĩ, voi quỳ, ngựa chiến và chó đá chạm khắc tinh xảo, phản ánh trình độ nghệ thuật điêu khắc đá đỉnh cao thế kỷ XVII.",
     descEn: "Bau Stone Mausoleum in Cam Bao hamlet is a National Historical and Cultural Relic (designated in 1964), serving as the resting place of Duke Ngo Dinh Hoanh, a military mandarin under King Le Than Tong. Built of ancient laterite stone, its sacred path features finely carved stone warriors, kneeling elephants, warhorses, and guardian dogs."
   },
@@ -43,7 +43,7 @@ const HERITAGE_SITES = [
     village: "Cẩm Bào",
     type: "chua",
     image: "img_content/4. Chùa Diên Quang.jpg",
-    mapUrl: "[https://maps.app.goo.gl/CCzcxNxMmJNkZ1fT6?g_st=ic](https://maps.app.goo.gl/CCzcxNxMmJNkZ1fT6?g_st=ic)",
+    mapUrl: "https://maps.app.goo.gl/CCzcxNxMmJNkZ1fT6?g_st=ic",
     desc: "Chùa Diên Quang là công trình tôn giáo truyền thống thuộc thôn Cẩm Bào, góp phần hoàn thiện không gian văn hóa tâm linh của làng cùng với quần thể Lăng đá Bầu. Tư liệu lịch sử chuyên sâu về niên đại khởi dựng và bia ký của chùa đang tiếp tục được Ban Văn hóa – Xã hội xã Xuân Cẩm sưu tầm, cập nhật.",
     descEn: "Dien Quang Pagoda is a traditional Buddhist temple in Cam Bao hamlet, complementing the village's spiritual landscape alongside Bau Stone Mausoleum. Detailed archival records are being compiled by the commune's cultural office."
   },
@@ -55,7 +55,7 @@ const HERITAGE_SITES = [
     village: "Cẩm Xuyên",
     type: "cach_mang",
     image: "img_content/5. Di tích Bác Hồ về thăm thôn Cẩm Xuyên.jpg",
-    mapUrl: "[https://maps.app.goo.gl/TFcofh5qXBMAX2WV8?g_st=ic](https://maps.app.goo.gl/TFcofh5qXBMAX2WV8?g_st=ic)",
+    mapUrl: "https://maps.app.goo.gl/TFcofh5qXBMAX2WV8?g_st=ic",
     desc: "Di tích lưu niệm Bác Hồ về thăm thôn Cẩm Xuyên là Di tích Lịch sử cấp Quốc gia, ghi dấu sự kiện trọng đại ngày 08/02/1955 khi Chủ tịch Hồ Chí Minh về thăm, dự và nói chuyện tại Hội nghị tổng kết cải cách ruộng đất đợt II của tỉnh tổ chức tại địa phương. Tại đây, Người đã ân cần thăm hỏi và căn dặn cán bộ, nhân dân phát huy tinh thần đoàn kết, chăm lo đời sống và đẩy mạnh tăng gia sản xuất, trở thành địa chỉ đỏ giáo dục truyền thống cách mạng cho các thế hệ.",
     descEn: "This National Historical Relic commemorates February 8, 1955, when President Ho Chi Minh visited Cam Xuyen hamlet to address the provincial land reform review conference, encouraging local cadres and residents to foster solidarity and agricultural production."
   },
@@ -67,7 +67,7 @@ const HERITAGE_SITES = [
     village: "Cẩm Xuyên",
     type: "dinh",
     image: "img_content/6. Đình Cẩm Xuyên.jpg",
-    mapUrl: "[https://maps.app.goo.gl/7U35WScf2DmnFrHR8?g_st=ic](https://maps.app.goo.gl/7U35WScf2DmnFrHR8?g_st=ic)",
+    mapUrl: "https://maps.app.goo.gl/7U35WScf2DmnFrHR8?g_st=ic",
     desc: "Đình Cẩm Xuyên là ngôi đình cổ kính của thôn Cẩm Xuyên, nơi phụng thờ Đức Thánh Tam Giang (Trương Hống, Trương Hát) cùng các vị thần Quý Minh, Đương Giang có công hộ quốc an dân. Công trình hiện còn lưu giữ tấm văn bia cổ có niên hiệu năm 1772 và mang giá trị lịch sử đặc biệt khi từng là nơi Chủ tịch Hồ Chí Minh tới nói chuyện với đông đảo nhân dân địa phương trong chuyến thăm ngày 08/02/1955.",
     descEn: "Cam Xuyen Communal House is an ancient village temple dedicated to Saint Tam Giang (Truong Hong, Truong Hat), Quy Minh, and Duong Giang. Preserving a 1772 stone stele, it also holds modern historical significance as the venue where President Ho Chi Minh spoke to local residents on February 8, 1955."
   },
@@ -79,7 +79,7 @@ const HERITAGE_SITES = [
     village: "Cẩm Xuyên",
     type: "chua",
     image: "img_content/7. Chùa Cẩm Xuyên.jpg",
-    mapUrl: "[https://maps.app.goo.gl/7U35WScf2DmnFrHR8?g_st=ic](https://maps.app.goo.gl/7U35WScf2DmnFrHR8?g_st=ic)",
+    mapUrl: "https://maps.app.goo.gl/7U35WScf2DmnFrHR8?g_st=ic",
     desc: "Chùa Cẩm Xuyên nằm liền kề Đình Cẩm Xuyên trong cụm di tích văn hóa tín ngưỡng trung tâm thôn Cẩm Xuyên, là nơi sinh hoạt Phật giáo và lễ hội truyền thống của cộng đồng dân cư địa phương. Nội dung giới thiệu chi tiết về lịch sử kiến tạo đang tiếp tục được bổ sung từ hồ sơ kiểm kê của xã.",
     descEn: "Located beside Cam Xuyen Communal House within the hamlet's central heritage cluster, Cam Xuyen Pagoda serves local Buddhist worship and traditional community festivals. Detailed historical records are being updated from commune archives."
   },
@@ -91,7 +91,7 @@ const HERITAGE_SITES = [
     village: "Cẩm Hoàng",
     type: "dinh",
     image: "img_content/8. Đình Cẩm Hoàng.jpg",
-    mapUrl: "[https://maps.apple.com/?auid=734941161859012521&ll=21.271540,105.924098&lsp=7618&q=V%E1%BB%8B%20tr%C3%AD%20%C4%91%C3%A1nh%20d%E1%BA%A5u&t=m](https://maps.apple.com/?auid=734941161859012521&ll=21.271540,105.924098&lsp=7618&q=V%E1%BB%8B%20tr%C3%AD%20%C4%91%C3%A1nh%20d%E1%BA%A5u&t=m)",
+    mapUrl: "https://maps.apple.com/?auid=734941161859012521&ll=21.271540,105.924098&lsp=7618&q=V%E1%BB%8B%20tr%C3%AD%20%C4%91%C3%A1nh%20d%E1%BA%A5u&t=m",
     desc: "Đình Cẩm Hoàng là thiết chế văn hóa tín ngưỡng trung tâm trong quần thể Đình – Nghè – Chùa của thôn Cẩm Hoàng, gắn liền với sinh hoạt cộng đồng và lễ hội truyền thống của làng. Tư liệu thần phả và lịch sử chi tiết của công trình đang tiếp tục được Ban Văn hóa – Xã hội xã Xuân Cẩm cập nhật.",
     descEn: "Cam Hoang Communal House is the central civic-religious landmark within the Communal House – Shrine – Pagoda cluster of Cam Hoang hamlet. Detailed archival records are being compiled by the commune's cultural office."
   },
@@ -103,7 +103,7 @@ const HERITAGE_SITES = [
     village: "Cẩm Hoàng",
     type: "lang_nghe",
     image: "img_content/9. Nghè Cẩm Hoàng.jpg",
-    mapUrl: "[https://maps.apple.com/?auid=734941161859012521&ll=21.271540,105.924098&lsp=7618&q=V%E1%BB%8B%20tr%C3%AD%20%C4%91%C3%A1nh%20d%E1%BA%A5u&t=m](https://maps.apple.com/?auid=734941161859012521&ll=21.271540,105.924098&lsp=7618&q=V%E1%BB%8B%20tr%C3%AD%20%C4%91%C3%A1nh%20d%E1%BA%A5u&t=m)",
+    mapUrl: "https://maps.apple.com/?auid=734941161859012521&ll=21.271540,105.924098&lsp=7618&q=V%E1%BB%8B%20tr%C3%AD%20%C4%91%C3%A1nh%20d%E1%BA%A5u&t=m",
     desc: "Nghè Cẩm Hoàng là cơ sở tín ngưỡng dân gian cổ thuộc cụm di tích thôn Cẩm Hoàng, gắn với các nghi thức tế tự và rước lễ truyền thống của nhân dân trong làng. Hồ sơ tư liệu chi tiết về lịch sử di tích đang tiếp tục được rà soát, bổ sung từ nguồn lưu trữ địa phương.",
     descEn: "Cam Hoang Shrine is an ancient folk sanctuary within Cam Hoang hamlet's heritage complex, associated with traditional village ritual processions. Detailed historical documentation is being updated from local archives."
   },
@@ -115,7 +115,7 @@ const HERITAGE_SITES = [
     village: "Cẩm Hoàng",
     type: "chua",
     image: "img_content/10. Chùa Cẩm Hoàng.jpg",
-    mapUrl: "[https://maps.apple.com/?auid=734941161859012521&ll=21.271540,105.924098&lsp=7618&q=V%E1%BB%8B%20tr%C3%AD%20%C4%91%C3%A1nh%20d%E1%BA%A5u&t=m](https://maps.apple.com/?auid=734941161859012521&ll=21.271540,105.924098&lsp=7618&q=V%E1%BB%8B%20tr%C3%AD%20%C4%91%C3%A1nh%20d%E1%BA%A5u&t=m)",
+    mapUrl: "https://maps.apple.com/?auid=734941161859012521&ll=21.271540,105.924098&lsp=7618&q=V%E1%BB%8B%20tr%C3%AD%20%C4%91%C3%A1nh%20d%E1%BA%A5u&t=m",
     desc: "Chùa Cẩm Hoàng hợp cùng Đình và Nghè Cẩm Hoàng tạo nên quần thể di tích văn hóa tâm linh hoàn chỉnh của thôn Cẩm Hoàng, đáp ứng nhu cầu sinh hoạt tín ngưỡng Phật giáo của nhân dân địa phương. Thông tin khảo cứu chi tiết đang tiếp tục được cập nhật.",
     descEn: "Cam Hoang Pagoda joins Cam Hoang Communal House and Shrine to form a unified spiritual heritage complex serving Buddhist worship in Cam Hoang hamlet. Detailed historical research notes are being updated."
   },
@@ -127,7 +127,7 @@ const HERITAGE_SITES = [
     village: "Đông Lâm",
     type: "dinh",
     image: "img_content/11. Đình Đông Lâm.jpg",
-    mapUrl: "[https://maps.app.goo.gl/t5PEg5zbPCtWkeNJA?g_st=ic](https://maps.app.goo.gl/t5PEg5zbPCtWkeNJA?g_st=ic)",
+    mapUrl: "https://maps.app.goo.gl/t5PEg5zbPCtWkeNJA?g_st=ic",
     desc: "Đình Đông Lâm là công trình kiến trúc tín ngưỡng truyền thống của thôn Đông Lâm, giữ vai trò trung tâm sinh hoạt văn hóa cộng đồng và tổ chức hội làng hằng năm. Tư liệu lịch sử chuyên sâu của di tích đang tiếp tục được Ban Văn hóa – Xã hội xã Xuân Cẩm sưu tầm, bổ sung.",
     descEn: "Dong Lam Communal House is the traditional religious and community center of Dong Lam hamlet, hosting annual village festivals. Detailed historical records are being compiled by the commune's cultural office."
   },
@@ -139,7 +139,7 @@ const HERITAGE_SITES = [
     village: "Đông Lâm",
     type: "chua",
     image: "img_content/12. Chùa Đông Lâm.jpg",
-    mapUrl: "[https://maps.app.goo.gl/DPv2u8nWo2LcqdbJ8?g_st=ic](https://maps.app.goo.gl/DPv2u8nWo2LcqdbJ8?g_st=ic)",
+    mapUrl: "https://maps.app.goo.gl/DPv2u8nWo2LcqdbJ8?g_st=ic",
     desc: "Chùa Đông Lâm là cơ sở thờ tự Phật giáo truyền thống thuộc thôn Đông Lâm, gắn bó mật thiết với đời sống văn hóa tâm linh của cư dân trong thôn. Nội dung tư liệu lịch sử chi tiết đang tiếp tục được cập nhật từ hồ sơ di tích địa phương.",
     descEn: "Dong Lam Pagoda is a traditional Buddhist temple in Dong Lam hamlet closely connected to the spiritual life of local residents. Detailed historical documentation is being updated from local heritage files."
   },
@@ -151,7 +151,7 @@ const HERITAGE_SITES = [
     village: "Nga Trại",
     type: "dinh",
     image: "img_content/13. Đình Nga Trại.jpg",
-    mapUrl: "[https://maps.app.goo.gl/8yR8yKxVdgzdA3Lp7?g_st=ic](https://maps.app.goo.gl/8yR8yKxVdgzdA3Lp7?g_st=ic)",
+    mapUrl: "https://maps.app.goo.gl/8yR8yKxVdgzdA3Lp7?g_st=ic",
     desc: "Đình Nga Trại là thiết chế văn hóa truyền thống tiêu biểu của thôn Nga Trại, nơi diễn ra các hoạt động hội họp, tế lễ và sinh hoạt lễ hội cộng đồng của làng. Tư liệu lịch sử chi tiết đang tiếp tục được rà soát, bổ sung từ Ban Văn hóa – Xã hội xã Xuân Cẩm.",
     descEn: "Nga Trai Communal House is a traditional cultural landmark of Nga Trai hamlet serving community gatherings and village rituals. Detailed historical records are being updated by the commune's cultural office."
   },
@@ -163,7 +163,7 @@ const HERITAGE_SITES = [
     village: "Nga Trại",
     type: "chua",
     image: "img_content/14. Chùa nga Trại.jpg",
-    mapUrl: "[https://maps.app.goo.gl/8yR8yKxVdgzdA3Lp7?g_st=ic](https://maps.app.goo.gl/8yR8yKxVdgzdA3Lp7?g_st=ic)",
+    mapUrl: "https://maps.app.goo.gl/8yR8yKxVdgzdA3Lp7?g_st=ic",
     desc: "Chùa Nga Trại nằm trong cụm di tích đình – chùa của thôn Nga Trại, là không gian sinh hoạt văn hóa tâm linh quen thuộc của nhân dân địa phương. Hồ sơ tư liệu chi tiết về lịch sử kiến tạo chùa đang tiếp tục được bổ sung.",
     descEn: "Nga Trai Pagoda forms part of the communal house–pagoda complex of Nga Trai hamlet, serving as a familiar spiritual center for local residents. Detailed historical records are being updated."
   },
@@ -175,7 +175,7 @@ const HERITAGE_SITES = [
     village: "Hương Câu",
     type: "dinh",
     image: "img_content/15. Đình Hương Câu.jpg",
-    mapUrl: "[https://www.google.com/maps/place//data=!4m2!3m1!1s0x31351acf582aac2f:0x6fbfc1d574ca06fb?entry=s&sa=X&ved=2ahUKEwiIhoX5hsWVAxUhklYBHaANOpYQ4kB6BAgWEAA&hl=vi](https://www.google.com/maps/place//data=!4m2!3m1!1s0x31351acf582aac2f:0x6fbfc1d574ca06fb?entry=s&sa=X&ved=2ahUKEwiIhoX5hsWVAxUhklYBHaANOpYQ4kB6BAgWEAA&hl=vi)",
+    mapUrl: "https://www.google.com/maps/place//data=!4m2!3m1!1s0x31351acf582aac2f:0x6fbfc1d574ca06fb?entry=s&sa=X&ved=2ahUKEwiIhoX5hsWVAxUhklYBHaANOpYQ4kB6BAgWEAA&hl=vi",
     desc: "Đình Hương Câu là công trình văn hóa tín ngưỡng truyền thống của thôn Hương Câu, nơi gắn kết cộng đồng dân cư và duy trì các nghi thức lễ hội cổ truyền. Thông tin lịch sử chuyên sâu của di tích đang tiếp tục được cập nhật từ nguồn lưu trữ địa phương.",
     descEn: "Huong Cau Communal House is a traditional religious landmark in Huong Cau hamlet fostering community cohesion and traditional village festivals. Detailed historical notes are being updated from local archives."
   },
@@ -187,7 +187,7 @@ const HERITAGE_SITES = [
     village: "Hương Câu",
     type: "chua",
     image: "img_content/16. Chùa Cả (Diên khách tự).jpg",
-    mapUrl: "[https://www.google.com/maps/search/?api=1&query=21.285254514554815,105.94345969653119](https://www.google.com/maps/search/?api=1&query=21.285254514554815,105.94345969653119)",
+    mapUrl: "https://www.google.com/maps/search/?api=1&query=21.285254514554815,105.94345969653119",
     desc: "Chùa Cả (tên chữ là Diên Khách Tự) là cơ sở thờ tự Phật giáo tiêu biểu của thôn Hương Câu, giữ vai trò quan trọng trong đời sống văn hóa tâm linh của nhân dân địa phương. Tư liệu lịch sử chi tiết và văn bia của chùa đang tiếp tục được Ban Văn hóa – Xã hội xã Xuân Cẩm sưu tầm, bổ sung.",
     descEn: "Ca Pagoda (literary name Dien Khach Tu) is a prominent Buddhist temple in Huong Cau hamlet playing an important role in local spiritual life. Detailed historical and stele records are being compiled by the commune's cultural office."
   },
@@ -199,7 +199,7 @@ const HERITAGE_SITES = [
     village: "Hương Câu",
     type: "chua",
     image: "img_content/17. Chùa Ngọc Hiên.jpg",
-    mapUrl: "[https://www.google.com/maps/place//data=!4m2!3m1!1s0x31351b003fe11773:0xcecddf40f1ca59a0?entry=s&sa=X&ved=2ahUKEwjgua7dh8WVAxXQZfUHHf_LIAMQ4kB6BAgYEAA&hl=vi](https://www.google.com/maps/place//data=!4m2!3m1!1s0x31351b003fe11773:0xcecddf40f1ca59a0?entry=s&sa=X&ved=2ahUKEwjgua7dh8WVAxXQZfUHHf_LIAMQ4kB6BAgYEAA&hl=vi)",
+    mapUrl: "https://www.google.com/maps/place//data=!4m2!3m1!1s0x31351b003fe11773:0xcecddf40f1ca59a0?entry=s&sa=X&ved=2ahUKEwjgua7dh8WVAxXQZfUHHf_LIAMQ4kB6BAgYEAA&hl=vi",
     desc: "Chùa Ngọc Hiên là một trong những ngôi chùa cổ thuộc đơn vị thôn Hương Câu, góp phần tạo nên hệ thống di tích Phật giáo phong phú của địa phương. Nội dung tư liệu lịch sử chi tiết đang tiếp tục được rà soát, cập nhật.",
     descEn: "Ngoc Hien Pagoda is one of the historic Buddhist temples in Huong Cau hamlet, enriching the area's religious heritage. Detailed historical documentation is being updated."
   },
@@ -211,7 +211,7 @@ const HERITAGE_SITES = [
     village: "Hạc Lâm",
     type: "dinh",
     image: "img_content/18. Đình Hạc Lâm.jpg",
-    mapUrl: "[https://maps.app.goo.gl/oZsbGi45bNDS97z79?g_st=ic](https://maps.app.goo.gl/oZsbGi45bNDS97z79?g_st=ic)",
+    mapUrl: "https://maps.app.goo.gl/oZsbGi45bNDS97z79?g_st=ic",
     desc: "Đình Hạc Lâm (xưa còn gọi là đình Hược Lâm) là công trình kiến trúc tín ngưỡng cổ kính tiêu biểu của thôn Hạc Lâm, mang đậm dấu ấn nghệ thuật kiến trúc truyền thống từ thời Lê vùng Kinh Bắc. Cùng với Chùa Già Đề và khu giếng cổ Hạc Lâm, ngôi đình tạo thành quần thể di tích văn hóa làng cổ đặc sắc, nơi lưu giữ ký ức lịch sử và các nghi lễ truyền thống của cộng đồng dân cư.",
     descEn: "Hac Lam Communal House (historically Huoc Lam) is a traditional religious landmark in Hac Lam hamlet bearing architectural hallmarks from the Le dynasty in Kinh Bac. Together with Gia De Pagoda and the ancient village well, it forms an authentic heritage ensemble."
   },
@@ -223,7 +223,7 @@ const HERITAGE_SITES = [
     village: "Hạc Lâm",
     type: "chua",
     image: "img_content/19. CHùa Hạc Lâm.jpg",
-    mapUrl: "[https://maps.app.goo.gl/deYg3ExgcLFJ3enB9?g_st=ic](https://maps.app.goo.gl/deYg3ExgcLFJ3enB9?g_st=ic)",
+    mapUrl: "https://maps.app.goo.gl/deYg3ExgcLFJ3enB9?g_st=ic",
     desc: "Chùa Già Đề (còn gọi là Chùa Hạc Lâm) nằm trong cụm di tích liên hoàn Đình – Chùa – Giếng cổ của thôn Hạc Lâm, mang dấu ấn kiến trúc cổ truyền từ thời Lê vùng Kinh Bắc. Ngôi cổ tự là trung tâm sinh hoạt văn hóa Phật giáo thanh tịnh, gắn bó chặt chẽ với đời sống tinh thần và truyền thống lịch sử của nhân dân thôn Hạc Lâm.",
     descEn: "Gia De Pagoda (also known as Hac Lam Pagoda) forms part of Hac Lam hamlet's interconnected Communal House – Pagoda – Ancient Well complex with Le-dynasty Kinh Bac architectural roots, serving as a serene Buddhist center for the community."
   },
@@ -235,7 +235,7 @@ const HERITAGE_SITES = [
     village: "Hạc Lâm",
     type: "lang_nghe",
     image: "img_content/20. Lăng Quận công Nguyễn Thế Lai.jpg",
-    mapUrl: "[https://maps.app.goo.gl/2fogaGpJnVpBsnDX6?g_st=ic](https://maps.app.goo.gl/2fogaGpJnVpBsnDX6?g_st=ic)",
+    mapUrl: "https://maps.app.goo.gl/2fogaGpJnVpBsnDX6?g_st=ic",
     desc: "Lăng quận công Nguyễn Thế Lai tại thôn Hạc Lâm là Di tích Lịch sử – Văn hóa cấp Tỉnh, nơi an nghỉ của vị quan thanh liêm thời phong kiến. Theo sử liệu địa phương, khi về hưu trí tại quê nhà Hạc Lâm, Quận công Nguyễn Thế Lai đã bỏ tiền mua ruộng ban cho dân làng làm ruộng hậu, ruộng thờ cúng. Khu lăng được bao quanh bởi bốn bức tường đá cổ kính cùng hệ thống bia đá và tượng đá chạm khắc công phu.",
     descEn: "The Mausoleum of Duke Nguyen The Lai in Hac Lam hamlet is a Provincial Historical and Cultural Relic honoring an upright mandarin who donated farmland to villagers upon retirement. The complex is enclosed by four ancient stone walls with finely carved steles and statues."
   },
@@ -247,7 +247,7 @@ const HERITAGE_SITES = [
     village: "Mai Hạ",
     type: "chua",
     image: "img_content/21. Chùa Linh Quang.jpg",
-    mapUrl: "[https://maps.app.goo.gl/ZmeSYQFfDKm45FSm9?g_st=iz](https://maps.app.goo.gl/ZmeSYQFfDKm45FSm9?g_st=iz)",
+    mapUrl: "https://maps.app.goo.gl/ZmeSYQFfDKm45FSm9?g_st=iz",
     desc: "Chùa Linh Quang là cơ sở thờ tự Phật giáo truyền thống thuộc đơn vị Mai Hạ, đáp ứng nhu cầu sinh hoạt văn hóa tâm linh và lễ hội của nhân dân địa phương. Hồ sơ tư liệu chi tiết về lịch sử xây dựng công trình đang tiếp tục được Ban Văn hóa – Xã hội xã Xuân Cẩm cập nhật.",
     descEn: "Linh Quang Pagoda is a traditional Buddhist temple in Mai Ha unit serving local spiritual worship and community festivals. Detailed historical records are being updated by the commune's cultural office."
   },
@@ -259,7 +259,7 @@ const HERITAGE_SITES = [
     village: "Phúc Linh",
     type: "dinh",
     image: "img_content/22. Đình Phúc Linh.jpg",
-    mapUrl: "[https://maps.app.goo.gl/D1gvopy6EzZsUBTFA?g_st=iz](https://maps.app.goo.gl/D1gvopy6EzZsUBTFA?g_st=iz)",
+    mapUrl: "https://maps.app.goo.gl/D1gvopy6EzZsUBTFA?g_st=iz",
     desc: "Đình Phúc Linh là thiết chế văn hóa tín ngưỡng trung tâm của thôn Phúc Linh, nơi tổ chức các sinh hoạt cộng đồng và nghi lễ truyền thống của làng. Tư liệu lịch sử chuyên sâu của di tích đang tiếp tục được rà soát, bổ sung từ nguồn lưu trữ địa phương.",
     descEn: "Phuc Linh Communal House is the central civic-religious landmark of Phuc Linh hamlet hosting community activities and traditional village rituals. Detailed historical records are being updated from local archives."
   },
@@ -271,7 +271,7 @@ const HERITAGE_SITES = [
     village: "Nội Hương",
     type: "dinh",
     image: "img_content/23. Đình Nội Hương.jpg",
-    mapUrl: "[https://maps.app.goo.gl/K6a9hB5eTZooc4cN6?g_st=iz](https://maps.app.goo.gl/K6a9hB5eTZooc4cN6?g_st=iz)",
+    mapUrl: "https://maps.app.goo.gl/K6a9hB5eTZooc4cN6?g_st=iz",
     desc: "Đình Nội Hương là công trình kiến trúc tín ngưỡng truyền thống của thôn Nội Hương, gắn với lịch sử hình thành làng xã và sinh hoạt lễ hội văn hóa của cư dân địa phương. Thông tin khảo cứu chi tiết đang tiếp tục được Ban Văn hóa – Xã hội xã Xuân Cẩm cập nhật.",
     descEn: "Noi Huong Communal House is a traditional religious structure in Noi Huong hamlet tied to local settlement history and village festivals. Detailed historical research notes are being updated by the commune's cultural office."
   },
@@ -283,7 +283,7 @@ const HERITAGE_SITES = [
     village: "Lý Viên",
     type: "dinh",
     image: "img_content/24. Đình Lý Viên.jpg",
-    mapUrl: "[https://maps.app.goo.gl/KNsaDNz9Rz4QEjkw8?g_st=ic](https://maps.app.goo.gl/KNsaDNz9Rz4QEjkw8?g_st=ic)",
+    mapUrl: "https://maps.app.goo.gl/KNsaDNz9Rz4QEjkw8?g_st=ic",
     desc: "Đình Lý Viên là biểu tượng văn hóa cộng đồng truyền thống của thôn Lý Viên, giữ vai trò nơi hội họp, tế lễ và bảo tồn phong tục tập quán tốt đẹp của nhân dân trong thôn. Tư liệu lịch sử chi tiết đang tiếp tục được sưu tầm, bổ sung.",
     descEn: "Ly Vien Communal House is the traditional community landmark of Ly Vien hamlet preserving local customs and ritual ceremonies. Detailed historical documentation is being compiled."
   },
@@ -295,7 +295,7 @@ const HERITAGE_SITES = [
     village: "Lý Viên",
     type: "chua",
     image: "img_content/25. Chùa Lý Viên.jpg",
-    mapUrl: "[https://maps.app.goo.gl/xcbUv2iHkQiwS9yVA?g_st=ic](https://maps.app.goo.gl/xcbUv2iHkQiwS9yVA?g_st=ic)",
+    mapUrl: "https://maps.app.goo.gl/xcbUv2iHkQiwS9yVA?g_st=ic",
     desc: "Chùa Lý Viên nằm trong cụm di tích đình – chùa của thôn Lý Viên, là cơ sở tín ngưỡng Phật giáo gắn bó lâu đời với đời sống tinh thần của nhân dân địa phương. Nội dung tư liệu lịch sử chi tiết đang tiếp tục được cập nhật từ hồ sơ kiểm kê của xã.",
     descEn: "Ly Vien Pagoda belongs to the communal house–pagoda cluster of Ly Vien hamlet, serving longstanding Buddhist spiritual life for local residents. Detailed historical records are being updated from commune files."
   },
@@ -307,7 +307,7 @@ const HERITAGE_SITES = [
     village: "Trung Tâm",
     type: "chua",
     image: "img_content/26. Chùa Cả.jpg",
-    mapUrl: "[https://maps.app.goo.gl/fjfUFJMBQNEzErXi6?g_st=ic](https://maps.app.goo.gl/fjfUFJMBQNEzErXi6?g_st=ic)",
+    mapUrl: "https://maps.app.goo.gl/fjfUFJMBQNEzErXi6?g_st=ic",
     desc: "Chùa Cả tại khu vực Trung Tâm là ngôi chùa truyền thống phục vụ nhu cầu sinh hoạt văn hóa tâm linh và lễ bái Phật giáo của đông đảo nhân dân địa phương. Tư liệu lịch sử chi tiết của công trình đang tiếp tục được Ban Văn hóa – Xã hội xã Xuân Cẩm rà soát, bổ sung.",
     descEn: "Ca Pagoda in the Trung Tam area is a traditional Buddhist temple serving spiritual worship for local residents. Detailed historical documentation is being updated by the commune's cultural office."
   },
@@ -319,7 +319,7 @@ const HERITAGE_SITES = [
     village: "Tân Cầu Rô",
     type: "lang_nghe",
     image: "img_content/27. Đền Long Động.jpg",
-    mapUrl: "[https://maps.apple.com/p/AXdu98a06GiB6H](https://maps.apple.com/p/AXdu98a06GiB6H)",
+    mapUrl: "https://maps.apple.com/p/AXdu98a06GiB6H",
     desc: "Đền Long Động tọa lạc tại khu vực Tân Cầu Rô, là cơ sở tín ngưỡng cổ kính phụng thờ Đức Thánh Tam Giang (danh tướng Trương Hát) gắn liền với phòng tuyến sông Cầu lịch sử. Công trình mang giá trị văn hóa tâm linh sâu sắc và là nơi nhân dân địa phương tổ chức lễ hội truyền thống hằng năm vào ngày 12 tháng 9 Âm lịch.",
     descEn: "Long Dong Temple in Tan Cau Ro is an ancient sanctuary dedicated to Saint Tam Giang (General Truong Hat) along the historic Cau River defense line, hosting an annual traditional festival on the 12th day of the 9th lunar month."
   },
@@ -331,7 +331,7 @@ const HERITAGE_SITES = [
     village: "Châu Lỗ",
     type: "dinh",
     image: "img_content/28. Đình Trâu Lỗ.jpg",
-    mapUrl: "[https://maps.app.goo.gl/hGEMWjBFC6t5NJmf7?g_st=iz](https://maps.app.goo.gl/hGEMWjBFC6t5NJmf7?g_st=iz)",
+    mapUrl: "https://maps.app.goo.gl/hGEMWjBFC6t5NJmf7?g_st=iz",
     desc: "Đình Trâu Lỗ tại thôn Châu Lỗ là Di tích Kiến trúc – Nghệ thuật cấp Quốc gia (được công nhận năm 1994). Ngôi đình cổ kính phụng thờ Đức Thánh Tam Giang cùng Vua Ông, Vua Bà, nổi bật với nghệ thuật chạm khắc gỗ dân gian tinh xảo và gắn liền với truyền thống hiếu học, khoa bảng lâu đời của vùng đất Trâu Lỗ xưa.",
     descEn: "Trau Lo Communal House in Chau Lo hamlet is a National Architectural and Artistic Relic (designated in 1994), dedicated to Saint Tam Giang, Vua Ong, and Vua Ba, renowned for its traditional folk woodcarvings and scholarly heritage."
   },
@@ -343,7 +343,7 @@ const HERITAGE_SITES = [
     village: "Châu Lỗ",
     type: "lang_nghe",
     image: "img_content/29. Đền Châu Lỗ.jpg",
-    mapUrl: "[https://maps.app.goo.gl/hGEMWjBFC6t5NJmf7?g_st=iz](https://maps.app.goo.gl/hGEMWjBFC6t5NJmf7?g_st=iz)",
+    mapUrl: "https://maps.app.goo.gl/hGEMWjBFC6t5NJmf7?g_st=iz",
     desc: "Đền Trâu Lỗ (Đền Châu Lỗ) nằm trong quần thể Di tích Kiến trúc – Nghệ thuật cấp Quốc gia tại thôn Châu Lỗ cùng với Đình Trâu Lỗ. Ngôi đền cổ kính lưu giữ nhiều giá trị văn hóa tín ngưỡng truyền thống, gắn với tục thờ phụng các bậc tiền nhân có công với dân với nước và truyền thống văn hiến của làng.",
     descEn: "Trau Lo Temple (Chau Lo Temple) forms part of Chau Lo hamlet's National Architectural and Artistic Relic complex alongside Trau Lo Communal House, preserving traditional veneration of historical benefactors and local cultural heritage."
   },
@@ -355,7 +355,7 @@ const HERITAGE_SITES = [
     village: "Châu Lỗ",
     type: "lang_nghe",
     image: "img_content/30. Lăng cụ Nghè Sổ.jpg",
-    mapUrl: "[https://maps.app.goo.gl/ypqGEuvDG4Wx3PYs6?g_st=iz](https://maps.app.goo.gl/ypqGEuvDG4Wx3PYs6?g_st=iz)",
+    mapUrl: "https://maps.app.goo.gl/ypqGEuvDG4Wx3PYs6?g_st=iz",
     desc: "Lăng cụ Nghè Sổ tại thôn Châu Lỗ là khu lăng mộ danh nhân khoa bảng Đình nguyên Tiến sĩ Nguyễn Đình Tuân (1867–1941, thường gọi là cụ Nghè Sổ). Ông là vị khoa bảng xuất sắc đỗ đầu kỳ thi Đình năm Tân Sửu (1901) dưới triều vua Thành Thái, là biểu tượng rạng rỡ cho truyền thống hiếu học và tinh thần tôn sư trọng đạo của quê hương Xuân Cẩm.",
     descEn: "Located in Chau Lo hamlet, this mausoleum honors First-Rank Palace Laureate Dr. Nguyen Dinh Tuan (1867–1941, popularly known as Nghe So), who placed first in the 1901 Imperial Court Examination under King Thanh Thai and stands as a proud symbol of local scholarship."
   },
@@ -367,7 +367,7 @@ const HERITAGE_SITES = [
     village: "Mai Thượng",
     type: "chua",
     image: "img_content/31. Chùa An Lạc.jpg",
-    mapUrl: "[https://maps.app.goo.gl/WASQDyVvWeQ4B1vF7?g_st=iz](https://maps.app.goo.gl/WASQDyVvWeQ4B1vF7?g_st=iz)",
+    mapUrl: "https://maps.app.goo.gl/WASQDyVvWeQ4B1vF7?g_st=iz",
     desc: "Chùa An Lạc là cơ sở thờ tự Phật giáo truyền thống thuộc đơn vị Mai Thượng, góp phần gìn giữ đời sống văn hóa tâm linh và nét đẹp sinh hoạt lễ hội của nhân dân địa phương. Tư liệu lịch sử chi tiết của công trình đang tiếp tục được Ban Văn hóa – Xã hội xã Xuân Cẩm cập nhật.",
     descEn: "An Lac Pagoda is a traditional Buddhist temple in Mai Thuong unit supporting local spiritual worship and community festivals. Detailed historical records are being updated by the commune's cultural office."
   },
@@ -379,7 +379,7 @@ const HERITAGE_SITES = [
     village: "Nguyễn",
     type: "dinh",
     image: "img_content/32. Đình Nguyễn.jpg",
-    mapUrl: "[https://maps.app.goo.gl/62JRd7Rki1iM9p2d7?g_st=iz](https://maps.app.goo.gl/62JRd7Rki1iM9p2d7?g_st=iz)",
+    mapUrl: "https://maps.app.goo.gl/62JRd7Rki1iM9p2d7?g_st=iz",
     desc: "Đình Nguyễn là công trình kiến trúc tín ngưỡng truyền thống của thôn Nguyễn, giữ vai trò trung tâm sinh hoạt cộng đồng và tổ chức các nghi thức lễ hội cổ truyền của làng. Hồ sơ tư liệu chi tiết về thần phả và lịch sử xây dựng đang tiếp tục được sưu tầm, bổ sung.",
     descEn: "Nguyen Communal House is the traditional religious and community landmark of Nguyen hamlet hosting annual village rituals. Detailed historical records are being compiled."
   },
@@ -391,7 +391,7 @@ const HERITAGE_SITES = [
     village: "Nguyễn",
     type: "chua",
     image: "img_content/33. Chùa Nguyễn.jpg",
-    mapUrl: "[https://maps.app.goo.gl/62JRd7Rki1iM9p2d7?g_st=iz](https://maps.app.goo.gl/62JRd7Rki1iM9p2d7?g_st=iz)",
+    mapUrl: "https://maps.app.goo.gl/62JRd7Rki1iM9p2d7?g_st=iz",
     desc: "Chùa Nguyễn nằm trong cụm di tích đình – chùa truyền thống của thôn Nguyễn, là nơi sinh hoạt tín ngưỡng Phật giáo quen thuộc của cư dân địa phương. Nội dung tư liệu lịch sử chi tiết đang tiếp tục được cập nhật từ nguồn lưu trữ của xã.",
     descEn: "Nguyen Pagoda belongs to the traditional communal house–pagoda cluster of Nguyen hamlet, serving local Buddhist spiritual life. Detailed historical documentation is being updated from commune records."
   },
@@ -403,7 +403,7 @@ const HERITAGE_SITES = [
     village: "Đông Trước",
     type: "dinh",
     image: "img_content/34. Đình Đông Trước.jpg",
-    mapUrl: "[https://maps.app.goo.gl/8DmfaLMSGxHHfcS57?g_st=iz](https://maps.app.goo.gl/8DmfaLMSGxHHfcS57?g_st=iz)",
+    mapUrl: "https://maps.app.goo.gl/8DmfaLMSGxHHfcS57?g_st=iz",
     desc: "Đình Đông Trước là thiết chế văn hóa truyền thống tiêu biểu của thôn Đông Trước, gắn bó với lịch sử hình thành làng xã và sinh hoạt lễ hội cộng đồng hằng năm. Tư liệu lịch sử chuyên sâu của di tích đang tiếp tục được Ban Văn hóa – Xã hội xã Xuân Cẩm rà soát, bổ sung.",
     descEn: "Dong Truoc Communal House is a traditional cultural landmark in Dong Truoc hamlet linked to local settlement history and annual community festivals. Detailed historical notes are being updated by the commune's cultural office."
   },
@@ -415,7 +415,7 @@ const HERITAGE_SITES = [
     village: "Đông Trước",
     type: "chua",
     image: "img_content/35. Chùa Thanh Quốc.jpg",
-    mapUrl: "[https://maps.app.goo.gl/8DmfaLMSGxHHfcS57?g_st=iz](https://maps.app.goo.gl/8DmfaLMSGxHHfcS57?g_st=iz)",
+    mapUrl: "https://maps.app.goo.gl/8DmfaLMSGxHHfcS57?g_st=iz",
     desc: "Chùa Thanh Quốc là cơ sở thờ tự Phật giáo cổ truyền thuộc thôn Đông Trước, hợp cùng Đình Đông Trước tạo nên không gian văn hóa tâm linh truyền thống của làng. Hồ sơ tư liệu chi tiết về lịch sử kiến tạo công trình đang tiếp tục được cập nhật.",
     descEn: "Thanh Quoc Pagoda is a traditional Buddhist temple in Dong Truoc hamlet, joining Dong Truoc Communal House to form the village's spiritual core. Detailed architectural history records are being updated."
   },
@@ -427,7 +427,7 @@ const HERITAGE_SITES = [
     village: "Mai Thượng",
     type: "lang_nghe",
     image: "img_content/36. Nghè Ngũ Giáp.jpg",
-    mapUrl: "[https://maps.app.goo.gl/cDFqooRNSK9857Dm8?g_st=iz](https://maps.app.goo.gl/cDFqooRNSK9857Dm8?g_st=iz)",
+    mapUrl: "https://maps.app.goo.gl/cDFqooRNSK9857Dm8?g_st=iz",
     desc: "Nghè Ngũ Giáp là di tích tín ngưỡng dân gian truyền thống tại đơn vị Mai Thượng, gắn với sinh hoạt văn hóa cộng đồng của các giáp trong làng từ xưa. Tư liệu lịch sử chi tiết của di tích đang tiếp tục được Ban Văn hóa – Xã hội xã Xuân Cẩm sưu tầm, bổ sung.",
     descEn: "Ngu Giap Shrine is a traditional folk sanctuary in Mai Thuong unit associated with historic village guild rituals. Detailed historical records are being compiled by the commune's cultural office."
   },
@@ -439,7 +439,7 @@ const HERITAGE_SITES = [
     village: "San",
     type: "dinh",
     image: "img_content/37. Đình San.jpg",
-    mapUrl: "[https://maps.app.goo.gl/JWzjcFbhhZV7TuZ1A?g_st=ic](https://maps.app.goo.gl/JWzjcFbhhZV7TuZ1A?g_st=ic)",
+    mapUrl: "https://maps.app.goo.gl/JWzjcFbhhZV7TuZ1A?g_st=ic",
     desc: "Đình Làng San là công trình kiến trúc tín ngưỡng cổ truyền của thôn San, giữ vai trò trung tâm sinh hoạt văn hóa cộng đồng và lưu giữ các nghi lễ truyền thống của nhân dân trong thôn. Nội dung tư liệu lịch sử chi tiết đang tiếp tục được cập nhật.",
     descEn: "Lang San Communal House is a traditional religious structure in San hamlet serving as the center of community cultural life and village rituals. Detailed historical records are being updated."
   },
@@ -451,7 +451,7 @@ const HERITAGE_SITES = [
     village: "San",
     type: "chua",
     image: "img_content/38. Chùa làng San.jpg",
-    mapUrl: "[https://maps.app.goo.gl/JWzjcFbhhZV7TuZ1A?g_st=ic](https://maps.app.goo.gl/JWzjcFbhhZV7TuZ1A?g_st=ic)",
+    mapUrl: "https://maps.app.goo.gl/JWzjcFbhhZV7TuZ1A?g_st=ic",
     desc: "Chùa Làng San nằm trong cụm di tích đình – chùa truyền thống của thôn San, là nơi sinh hoạt văn hóa tâm linh và lễ bái Phật giáo của cư dân địa phương. Hồ sơ tư liệu chi tiết về lịch sử xây dựng chùa đang tiếp tục được bổ sung.",
     descEn: "Lang San Pagoda belongs to the traditional communal house–pagoda cluster of San hamlet, serving local Buddhist spiritual life. Detailed historical documentation is being updated."
   },
@@ -463,7 +463,7 @@ const HERITAGE_SITES = [
     village: "Mai Trung",
     type: "chua",
     image: "img_content/39. Chùa Ân Quang.jpg",
-    mapUrl: "[https://maps.app.goo.gl/gRbzpbHuowsY75QD9?g_st=az](https://maps.app.goo.gl/gRbzpbHuowsY75QD9?g_st=az)",
+    mapUrl: "https://maps.app.goo.gl/gRbzpbHuowsY75QD9?g_st=az",
     desc: "Chùa Ân Quang là cơ sở thờ tự Phật giáo truyền thống thuộc đơn vị Mai Trung, gắn bó mật thiết với đời sống tinh thần và sinh hoạt văn hóa lễ hội của nhân dân địa phương. Tư liệu lịch sử chuyên sâu đang tiếp tục được Ban Văn hóa – Xã hội xã Xuân Cẩm cập nhật.",
     descEn: "An Quang Pagoda is a traditional Buddhist temple in Mai Trung unit closely connected to local spiritual and cultural life. Detailed historical records are being updated by the commune's cultural office."
   },
@@ -475,7 +475,7 @@ const HERITAGE_SITES = [
     village: "Ngọ Phúc",
     type: "dinh",
     image: "img_content/40. Đình Ngũ Phúc.jpg",
-    mapUrl: "[https://maps.app.goo.gl/YNjpXZ1xAnW7qiTw5?g_st=iz](https://maps.app.goo.gl/YNjpXZ1xAnW7qiTw5?g_st=iz)",
+    mapUrl: "https://maps.app.goo.gl/YNjpXZ1xAnW7qiTw5?g_st=iz",
     desc: "Đình Ngũ Phúc là thiết chế văn hóa tín ngưỡng truyền thống của thôn Ngọ Phúc, nơi hội họp cộng đồng và duy trì các sinh hoạt lễ hội cổ truyền của làng. Thông tin tư liệu lịch sử chi tiết đang tiếp tục được rà soát, bổ sung từ nguồn lưu trữ địa phương.",
     descEn: "Ngu Phuc Communal House is the traditional religious and community landmark of Ngo Phuc hamlet preserving village festivals and customs. Detailed historical records are being updated from local archives."
   },
@@ -491,8 +491,8 @@ const HERITAGE_SITES = [
       "img_content/41. Chùa Ngọ Khổng.jpg",
       "img_content/41.1. Đền Vường ngọ Khổng.jpg"
     ],
-    mapUrl: "[https://maps.app.goo.gl/kVoijM3ijjB8QTAD9](https://maps.app.goo.gl/kVoijM3ijjB8QTAD9)",
-    mapUrlSecondary: "[https://maps.app.goo.gl/NxGXtgFLjq7mMSas5?g_st=ic](https://maps.app.goo.gl/NxGXtgFLjq7mMSas5?g_st=ic)",
+    mapUrl: "https://maps.app.goo.gl/kVoijM3ijjB8QTAD9",
+    mapUrlSecondary: "https://maps.app.goo.gl/NxGXtgFLjq7mMSas5?g_st=ic",
     desc: "Quần thể Chùa Ngọ Khổng và Đền Vường Ngọ Khổng tại thôn Ngọ Khổng là cụm di tích văn hóa tâm linh – tín ngưỡng truyền thống của địa phương, kết hợp hài hòa giữa không gian thờ Phật và tín ngưỡng dân gian. Hồ sơ tư liệu chi tiết về lịch sử di tích đang tiếp tục được Ban Văn hóa – Xã hội xã Xuân Cẩm cập nhật.",
     descEn: "The Ngo Khong Pagoda and Vuong Ngo Khong Temple complex in Ngo Khong hamlet unites Buddhist worship and traditional folk veneration. Detailed historical documentation is being updated by the commune's cultural office."
   },
@@ -504,7 +504,7 @@ const HERITAGE_SITES = [
     village: "Ngọ Xá",
     type: "dinh",
     image: "img_content/42. Đình Ngọ Xá.jpg",
-    mapUrl: "[https://maps.app.goo.gl/SpAbG6WxnNsrmiVe8?g_st=ic](https://maps.app.goo.gl/SpAbG6WxnNsrmiVe8?g_st=ic)",
+    mapUrl: "https://maps.app.goo.gl/SpAbG6WxnNsrmiVe8?g_st=ic",
     desc: "Đình Ngọ Xá là công trình kiến trúc tín ngưỡng truyền thống của thôn Ngọ Xá, giữ vai trò trung tâm sinh hoạt văn hóa cộng đồng và gắn kết tình làng nghĩa xóm của nhân dân địa phương. Tư liệu lịch sử chuyên sâu của di tích đang tiếp tục được sưu tầm, bổ sung.",
     descEn: "Ngo Xa Communal House is a traditional religious landmark in Ngo Xa hamlet serving as the center of community cultural life. Detailed historical documentation is being compiled."
   }
@@ -572,12 +572,12 @@ const I18N = {
     safetyEyebrow: "Đồng hành cùng nhân dân & du khách",
     safetyTitle: "5 Trụ Sở & Điểm Hỗ Trợ Tại Địa Phương",
     supportCountBadge: "05 điểm hỗ trợ",
-    sup1Badge: "Hành chính & Dịch vụ công",
-    sup1Title: "Khu Trung tâm Hành chính & Dịch vụ công xã Xuân Cẩm",
-    sup1Desc: "Bao gồm trụ sở Đảng ủy, UBND, Trung tâm Cung ứng Dịch vụ sự nghiệp công và Trung tâm Phục vụ hành chính công xã Xuân Cẩm — đầu mối tiếp nhận thông tin, giải quyết thủ tục hành chính và hỗ trợ nhân dân, du khách về công tác, tham quan địa phương.",
-    sup2Badge: "Mặt trận & Đoàn thể",
-    sup2Title: "Trụ sở Ủy ban MTTQ và các tổ chức Chính trị xã hội xã Xuân Cẩm",
-    sup2Desc: "Đầu mối kết nối các hoạt động cộng đồng, Đoàn Thanh niên xung kích tình nguyện hướng dẫn và đồng hành cùng du khách tại các điểm di tích.",
+    sup1Badge: "Hành chính & Điều hành",
+    sup1Title: "Trụ sở Đảng ủy, UBND xã Xuân Cẩm",
+    sup1Desc: "Trung tâm hành chính, lãnh đạo và điều hành của địa phương; tiếp nhận thông tin, hướng dẫn thủ tục và hỗ trợ nhân dân cùng các đoàn khách về công tác, tham quan di tích trên địa bàn xã.",
+    sup2Badge: "Mặt trận, Đoàn thể & Dịch vụ công",
+    sup2Title: "Khu Trụ sở Ủy ban MTTQ, Đoàn thể & Trung tâm Dịch vụ công",
+    sup2Desc: "Gồm trụ sở Ủy ban MTTQ và các tổ chức Chính trị – Xã hội, Trung tâm Cung ứng Dịch vụ sự nghiệp công và Trung tâm Phục vụ hành chính công xã Xuân Cẩm — đầu mối giải quyết thủ tục công, kết nối cộng đồng và Đoàn Thanh niên đồng hành cùng du khách.",
     sup3Badge: "Y tế & Sơ cứu",
     sup3Title: "Trạm Y tế xã Xuân Cẩm",
     sup3Desc: "Hỗ trợ chăm sóc sức khỏe ban đầu, sơ cứu và tư vấn y tế kịp thời cho nhân dân cùng du khách thập phương khi về tham quan, dự lễ hội.",
@@ -648,12 +648,12 @@ const I18N = {
     safetyEyebrow: "Accompanying Residents & Visitors",
     safetyTitle: "5 Local Headquarters & Visitor Support Points",
     supportCountBadge: "05 support points",
-    sup1Badge: "Administration & Public Services",
-    sup1Title: "Xuan Cam Administrative & Public Service Complex",
-    sup1Desc: "Encompasses the Party Committee, People's Committee, Public Service Supply Center, and Public Administration Service Center — handling administrative procedures and assisting residents, delegations, and visitors.",
-    sup2Badge: "Fatherland Front & Unions",
-    sup2Title: "Xuan Cam Fatherland Front & Socio-Political Organizations Headquarters",
-    sup2Desc: "Coordinates community outreach and Youth Union volunteers assisting visitors across local heritage destinations.",
+    sup1Badge: "Administration & Governance",
+    sup1Title: "Xuan Cam Party Committee & People's Committee Headquarters",
+    sup1Desc: "Local administrative and governance headquarters providing official guidance and support for residents, delegations, and visitors exploring heritage sites in the commune.",
+    sup2Badge: "Fatherland Front, Unions & Public Services",
+    sup2Title: "Fatherland Front, Mass Organizations & Public Service Complex",
+    sup2Desc: "Comprises the Fatherland Front and Socio-Political Organizations, Public Service Supply Center, and Public Administration Service Center — handling public procedures and Youth Union visitor outreach.",
     sup3Badge: "Medical & First Aid",
     sup3Title: "Xuan Cam Commune Health Station",
     sup3Desc: "Provides primary healthcare, first aid, and medical assistance for residents and visitors attending local festivals.",
@@ -704,7 +704,7 @@ let heroSlideTimer = null;
 function removeVietnameseTones(str) {
   return str
     .normalize("NFD")
-    .replace(/[\u0300-\u036f]/g, "")
+    .replace(/[̀-ͯ]/g, "")
     .replace(/đ/g, "d")
     .replace(/Đ/g, "D")
     .toLowerCase()
@@ -724,7 +724,7 @@ function handleImageFallback(imgEl) {
   if (imgEl.dataset.fallbackApplied === "true") return;
   imgEl.dataset.fallbackApplied = "true";
   const label = imgEl.dataset.fallbackTitle || imgEl.alt || "Di tích Xã Xuân Cẩm";
-  const svg = `<svg xmlns="[http://www.w3.org/2000/svg](http://www.w3.org/2000/svg)" width="800" height="500" viewBox="0 0 800 500">
+  const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
     <defs>
       <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
         <stop offset="0%" stop-color="#e0f2fe"/>
@@ -970,7 +970,7 @@ async function initRealVisitorCounter() {
 
   try {
     const response = await fetch(
-      `[https://abacus.jasoncameron.dev/hit/$](https://abacus.jasoncameron.dev/hit/$){NAMESPACE}/${KEY}`,
+      `https://abacus.jasoncameron.dev/hit/${NAMESPACE}/${KEY}`,
       { method: "GET", cache: "no-store" }
     );
     if (!response.ok) throw new Error("Counter API error");
